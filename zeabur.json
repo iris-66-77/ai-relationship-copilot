@@ -1,0 +1,31 @@
+{
+  "services": [
+    {
+      "name": "ai-social-copilot",
+      "template": "NIXPACKS",
+      "region": "sgp1",
+      "buildCommand": "npm run build",
+      "startCommand": "npm start",
+      "ports": [
+        {
+          "port": 8787,
+          "type": "HTTP"
+        }
+      ],
+      "env": [
+        {
+          "key": "PORT",
+          "value": "8787"
+        },
+        {
+          "key": "OPENAI_API_KEY",
+          "value": ""
+        },
+        {
+          "key": "OPENAI_MODEL",
+          "value": "gpt-4.1-mini"
+        }
+      ]
+    }
+  ]
+}
